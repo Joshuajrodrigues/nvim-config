@@ -1,35 +1,24 @@
 --init--
 vim.o.number = true
 
--- vim-plug --
-vim.cmd [[
-call plug#begin('~/.local/share/nvim/plugged')
+require("plugs")
+require("keymaps")
+require("luxterm").setup({
+--direction:"horizontal",
+--size=20,
+--close_on_exit=false,
+--start_insert=true,
 
-Plug 'nvim-lua/plenary.nvim'
+keymaps={
+    toggle_manager = "<C-`>",     -- Toggle session manager
+    next_session = "<C-k>",       -- Next session keybinding
+    prev_session = "<C-j>",       -- Previous session keybinding
+    global_session_nav = false,   -- Enable global session navigation
+}
 
-" Telescope
-Plug 'nvim-telescope/telescope.nvim'
+})
 
-" Neo-tree
-Plug 'nvim-tree/nvim-web-devicons'
-Plug 'MunifTanjim/nui.nvim'
-Plug 'nvim-neo-tree/neo-tree.nvim'
-
-" Tabs barbar
-Plug 'nvim-tree/nvim-web-devicons' " OPTIONAL: for file icons
-Plug 'lewis6991/gitsigns.nvim' " OPTIONAL: for git status
-Plug 'romgrk/barbar.nvim'
-
-" themes
-Plug 'rebelot/kanagawa.nvim'
-
-
-call plug#end()
-]]
 
 vim.cmd("colorscheme kanagawa")
-
-
-require("keymaps")
 
 
