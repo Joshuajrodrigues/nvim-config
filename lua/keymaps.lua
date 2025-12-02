@@ -25,4 +25,4 @@ vim.keymap.set("n", "<A-j>", ":m .+1<CR>==")
 vim.keymap.set("v", "<A-k>", ":m '<-2<CR>gv=gv")
 vim.keymap.set("v", "<A-j>", ":m '>+1<CR>gv=gv")
 
-vim.keymap.set("n", "<leader>p", ":Telescope projects<CR>", { silent = true })
+vim.keymap.set("n", "<leader>p", ":Telescope project<CR>", { silent = true })
