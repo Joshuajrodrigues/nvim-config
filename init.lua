@@ -1,10 +1,7 @@
---init--
-vim.o.number = true
-vim.opt.autochdir = true
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
+vim.opt.termguicolors = true
 
--- Load lazy.nvim
---vim.opt.rtp:prepend("~/.local/share/nvim/lazy/lazy.nvim")
 require("config.lazy")
-require('mini.pairs').setup()
---require("lazy").setup(require("plugs"))
-vim.cmd("colorscheme gruvbox")
+vim.o.background = "dark" -- or "light" for light mode
+vim.cmd([[colorscheme gruvbox]])

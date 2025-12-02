@@ -1,4 +1,3 @@
-
 vim.keymap.set("i", "jk", "<Esc>")
 vim.keymap.set("i", "jj", "<Esc>")
 
@@ -9,11 +8,7 @@ vim.keymap.set("n", "<leader>g", ":Telescope live_grep<CR>")
 
 --neo-tree--
 
-vim.keymap.set("n", "<leader>e", ":Neotree toggle<CR>")
-
---bar-bar--
-
-require("barbarkeys")
+vim.keymap.set("n", "<leader>e", ":NvimTreeOpen<CR>")
 
 --move loc--
 
